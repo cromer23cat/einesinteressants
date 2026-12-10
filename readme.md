@@ -16,23 +16,20 @@ Aquest repositori conté el portal web d'accés a una selecció de recursos digi
   * Bingo interactiu de sumes, restes, multiplicacions i divisions amb tres nivells de dificultat i col·lecció de premis.
   * [Obrir aplicació ↗](https://cromer23cat.github.io/einesinteressants/bingomates/)
 
-### 📖 Llengua
-* **✍️ ortogra.fi** *(Autor: Aarón Fortuño)*
-  * Recursos oberts de llengua catalana (dictats, comprensions lectores, lectura en veu alta i comprensió oral). També inclou activitats i materials de coneixement del medi.
-  * [Obrir aplicació ↗](https://ortogra.fi/)
-
 ### 🏆 Jocs i concursos per equips
-* **🧠 Qui Sabe Què?** *(Autor: David Cordones)*
+* **🧠 Qui Sap Què?** *(Autor: David Cordones)*
   * Joc tipus Trivial per equips amb tauler de preguntes estàndard o generat amb IA, comodins i marcador interactiu per a l'aula.
   * [Obrir aplicació ↗](https://cromer23cat.github.io/einesinteressants/qui_sap_que/)
 
 ---
 
-## 🔗 Altres portals educatius relacionats
+## 🔗 Altres espais educatius
 
-* [📐 Matemàtiques](https://cromer23cat.github.io/matematiques/) — Càlcul mental, lògica i geometria.
-* [🌍 Medi (Cicle Superior)](https://cromer23cat.github.io/mediCS/) — Història, éssers vius i paisatges.
-* [📚 Llengua Castellana](https://cromer23cat.github.io/castellano/) — Ortografia, gramàtica i activitats.
+* **🧭 [Eines Educatives](https://cromer23cat.github.io/eineseducatives/)** — Guia per anar a totes.
+* **📐 [Matemàtiques](https://cromer23cat.github.io/matematiques/)** — Apps i jocs de matemàtiques.
+* **📚 [Llengua Castellana](https://cromer23cat.github.io/castellano/)** — Apps i jocs de llengua castellana.
+* **🌍 [Medi (Cicle Superior)](https://cromer23cat.github.io/mediCS/)** — Apps i jocs de Coneixement del Medi Natural i Social de Cicle Superior.
+* **🍎 [Eines per a Docents](https://cromer23cat.github.io/einesdocents/)** — Plataformes i recursos oberts per a docents.
 
 ---
 
